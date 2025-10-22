@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+
+    body {
+      margin: 0;
+    }
+
+    .top {
+      background-image: url(/images/desktop/image-hero.jpg);
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      padding-top: 50px;
+      padding-left: 140px;
+      padding-right: 380px;
+      position: relative;
+    }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .a {
+      display: flex;
+      width: 150px;
+      gap: 50px;
+    }
+
+    .textt {
+      color: white;
+      font-size: 3rem;
+      position: absolute;
+      top: 250px;
+      left: 140px;
+      border: solid white;
+      width: 600px;
+      height: 400px;
+      padding: 10px;
+    }
+
+    .soz {
+      background-color: white;
+      color: black;
+      display: flex;
+      flex-direction: column;
+      text-align: start;
+      padding: 20px 50px;
+      position: absolute;
+      top: 1150px;
+      left: 590px;
+    }
+    .p {
+      color: black;
+      font-size: 20px;
+    }
+
+    .soz h2 {
+      color: black;
+      font-size: 50px;
+    }
+
+    .VRman {
+      margin-top: 100px;
+      margin-left: 100px;
+    }
+
+    .bottongrid {
+      display: grid;
+      grid-template-columns: repeat (4, 1fr);
+      grid-template-rows: repeat (2, 1fr);
+      padding: 70px;
+    }
+
+    .suret1 {
+      grid-column: 1/2;
+      grid-row: 1;
+    }
+
+    .suret2 {
+      grid-column: 2/3;
+      grid-row: 1;
+    }
+
+    .suret3 {
+      grid-column: 3/4;
+      grid-row: 1;
+    }
+
+    .suret4 {
+      grid-column: 4/5;
+      grid-row: 1;
+    }
+
+    .bottongrid img {
+      width: 200px;
+    }
+  </style>
+  <body>
+    <div class="top">
+      <div class="head">
+        <div class="logo">
+          <img src="/images/logo.svg" />
+        </div>
+        <div class="a">
+          <a href="#" style="color: white">About</a>
+          <a href="#" style="color: white">Careers</a>
+          <a href="#" style="color: white">Events</a>
+          <a href="#" style="color: white">Products</a>
+          <a href="#" style="color: white">Support</a>
+        </div>
+      </div>
+      <div class="textt">
+        <h1>Immersive<br />experiences<br />that deliver</h1>
+      </div>
+    </div>
+
+    <div class="VRman">
+      <img src="images/desktop/image-interactive.jpg" alt="" class="chel" />
+
+      <div class="soz">
+        <h2>
+          The leader in <br />
+          interactive VR
+        </h2>
+        <p class="p">
+          Founded in 2011, Loopstudios has been producing world-class <br />
+          virtual reality projects for some of the best companies around the
+          <br />globe. Our award-winning creations have transformed
+          <br />businesses through digital experiences that bind to their brand.
+        </p>
+      </div>
+    </div>
+
+    <div class="bottongrid">
+      <div class="suret1">
+        <img src="/images/desktop/image-deep-earth.jpg" />
+      </div>
+      <div class="suret2">
+        <img src="/images/desktop/image-fisheye.jpg" />
+      </div>
+      <div class="suret3">
+        <img src="/images/desktop/image-from-above.jpg" />
+      </div>
+      <div class="suret4">
+        <img src="/images/desktop/image-curiosity.jpg" />
+      </div>
+      <div class="suret5">
+        <img src="/images/desktop/image-night-arcade.jpg" />
+      </div>
+      <div class="suret6">
+        <img src="/images/desktop/image-pocket-borealis.jpg" />
+      </div>
+      <div class="suret7">
+        <img src="/images/desktop/image-soccer-team.jpg" />
+      </div>
+      <div class="suret8">
+        <img src="/images/desktop/image-grid.jpg" />
+      </div>
+    </div>
+  </body>
+</html>
